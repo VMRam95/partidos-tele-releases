@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "v2_2",
+  "packageId": "com.vmram.partidos",
+  "versionCode": 8,
+  "versionName": "2.2",
+  "minSdk": 24,
+  "url": "https://github.com/VMRam95/partidos-tele-releases/releases/download/v2.2/Partidos-2.2.apk",
+  "size": 7838471,
+  "sha256": "5d04c724745d88baf06320217015bc2195a3d8fc885dacce4dacf0ba33b4f015",
+  "notes": "Partidos 2.2\n\n- Agenda adaptada a móvil y TV: cabecera y pie, filtros por horario y páginas.\n- Actualizaciones desde la propia app (Ajustes → Actualizaciones de Partidos).\n- Recordatorios que abren el partido exacto.\n- Vigilancia opcional de una fuente mejor mientras ves un partido.\n- Recomendaciones de VPN según lo que te ha funcionado.\n- Fuentes: fuera «Más fuentes del buscador» (mezclaba otros partidos), comprobación más rápida de fuentes repetidas y el partido abierto ya no espera al anterior."
+}
